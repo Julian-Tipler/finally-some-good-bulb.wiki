@@ -15,7 +15,7 @@
 | brightness  | integer   | not null          |
 | color       | integer   | not null          |
 
-# Rooms
+# Groups
 
 | column name | data type |      details      |
 |:-----------:|:---------:|:-----------------:|
